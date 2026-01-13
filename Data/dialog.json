@@ -1,0 +1,9 @@
+{
+  "INTRO": "\nMarkis de Katt har fått tag på en skogsrelik som är av intresse för en tredje part. Du måste hämta denna relik från det säkra valvet inne i en stor filial till Glada Grytets Bank. Banken bevakas av mekaniska Markis-vakter som du måste ta dig förbi.",
+  "SKADA": "\nAj! Du tar {0} skada!!:(",
+  "DÖD": "\nDina krafter sinar. Världen svartnar. Du är död.",
+  "HELA": "\nDu dricker drycken och får tillbaka {0} HP! :) Den smakar typ som BOB blandsaft.",
+  "FACKLA": "\nDu tänder facklan. Det blir lite ljusare.",
+  "SVÄRD": "\nDu svingar svärdet i luften.",
+  "OKÄND": "\nDu vet inte hur man använder {0}."
+}

@@ -1,0 +1,7 @@
+--- DEBUG START:( ---
+Letar efter fil i /home/rat/Skola/Programmering/RPG/bin/Debug/net8.0/Data/foremal.json
+Fil hittad:D innehåll: [
+  {
+    "Namn": "Svärd",
+    "Beskrivning": "Ett...
+Laddade 3 föremål. 

@@ -1,0 +1,2 @@
+/home/rat/Skola/Programmering/RPG/bin/Release/net8.0/linux-x64/publish/RPG.pdb
+/home/rat/Skola/Programmering/RPG/bin/Release/net8.0/linux-x64/publish/RPG

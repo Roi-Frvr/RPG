@@ -1,0 +1,14 @@
+[
+  {
+    "Namn": "Svärd",
+    "Beskrivning": "Ett rätt fint stålsvärd du fick av din gammelfarfar August Råtta. :) Eggen är slö men det funkar ok att slåss med. \n\nGör 8-12 skada."
+  },
+  {
+    "Namn": "Fackla",
+    "Beskrivning": "En pinne med en topp täckt i tjära. Bra att ha om det blir mörkt, men akta så du inte bränner upp din egen ryggsäck.",
+  },
+  {
+    "Namn": "Hälsodryck",
+    "Beskrivning": "En röd dryck förvarad i en stor, cognac-liknande flaska. Den luktar jordgubb. \n\n Helar 10-20 HP."
+  }
+]
